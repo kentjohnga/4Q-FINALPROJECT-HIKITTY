@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>HIKITTY</title>
+        <meta charset="UTF-8">
+        <meta name="Author" content="My name">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body> 
+        <div class="title"><h1>⋆˚౨ৎ ⋆.˚ HI KITTY</h1></div>
+
+        <div class="info">
+            <h2>About the Game</h2>
+            <p>This is a Hangman cute Hello Kitty ver. <(￣︶￣)></p>
+
+            <h2>Tutorial</h2>
+            <p>Click letters to guess the word, but each wrong guess will reduce your chances.<br>
+               You can win by completing the word before reaching 0 chances.<br>
+               </p>
+        </div>
+
+        <div class="username">
+            <p id="greetings"></p>
+            <form name="username-form" action="category.html" onsubmit="return validateName();">
+                <label for="username">Username:</label>
+                <input type="text" name="username" id="username" required>
+                <br><br>
+
+                <button type="submit">Start Game</button>
+            </form>
+            <button type="reset" onclick="resetUsername()">Reset Username</button>
+        </div>
+
+        <div class="leaderboard">
+            <h2>Leaderboard</h2>
+            <p id="leaderboardList"></p>
+        </div>
+
+        <script src="home.js"></script>    
+    </body>
+</html>

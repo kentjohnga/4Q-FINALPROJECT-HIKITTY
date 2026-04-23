@@ -1,0 +1,171 @@
+body {
+    margin: 0;
+    text-align: center;
+    font-family: 'Quicksand', sans-serif;
+    background-image: url('https://img.freepik.com/premium-vector/soft-pink-heart-blurred-background-vector_218660-852.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #444;
+}
+
+.title {
+    background: linear-gradient(135deg, #ff8fab, #ffc2d1);
+    padding: 18px 10px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(255, 143, 171, 0.35);
+}
+
+.title h1 {
+    margin: 0;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 22px;
+    color: white;
+    letter-spacing: 2px;
+    text-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.title .subtitle {
+    margin: 5px 0;
+    font-size: 13px;
+    color: #fff5f7;
+    opacity: 0.9;
+    letter-spacing: 1px;
+}
+
+.title .divider {
+    width: 60px;
+    height: 3px;
+    background: white;
+    margin: 8px auto 0;
+    border-radius: 10px;
+    opacity: 0.8;
+}
+
+h2 {
+    color: #ff6f91;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+input {
+    padding: 12px;
+    border-radius: 12px;
+    border: 2px solid #ffc2d1;
+    outline: none;
+    width: 70%;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #ff8fab;
+    box-shadow: 0 0 8px rgba(255, 143, 171, 0.4);
+}
+
+button {
+    background: linear-gradient(to right, #ff8fab, #ffb3c6);
+    border: none;
+    border-radius: 15px;
+    padding: 12px 18px;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    transition: 0.25s ease;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+button:hover {
+    transform: translateY(-2px) scale(1.03);
+    background: linear-gradient(to right, #ff6f91, #ff8fab);
+}
+
+.categories{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    margin-top: 90px;
+    max-width: none;
+    width: 100%;
+}
+
+.categories button{
+    width: 30%;
+    height: 150px;
+    font-size: 26px;
+    font-weight: bold;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(247, 116, 137);
+}
+
+.keyboard {
+    margin-top: 20px;
+}
+
+.keyboard button {
+    width: 45px;
+    height: 45px;
+    margin: 4px;
+    font-size: 16px;
+    border-radius: 10px;
+}
+
+.word-box {
+    font-size: 32px;
+    margin: 20px; 
+    letter-spacing: 12px;
+    font-weight: 600;
+}
+
+.message { 
+    font-size: 20px;
+    color: #ff4d6d;
+    margin: 15px; 
+    font-weight: 600;
+}
+
+.hangman img {
+    height: 300px;
+    margin-top: 10px;
+}
+
+.lives {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.resetButton, .goHomeButton {
+    margin: 10px;
+    font-weight: bold;
+    background: linear-gradient(to right, #ffd6a5, #fdffb6);
+    color: #555;
+}
+
+.info, .username, .leaderboard {
+    background: rgba(255, 255, 255, 0.9);
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 20px;
+    width: 85%;
+    max-width: 500px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    backdrop-filter: blur(6px);
+    border: 2px solid rgba(255, 182, 193, 0.5);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12), inset 0 0 10px rgba(255, 192, 203, 0.2);
+}
+
+#greetings {
+    font-weight: 600;
+    color: #ff6f91;
+    margin-bottom: 10px;
+}

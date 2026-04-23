@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Hangman</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="title"><h1>⋆˚౨ৎ ⋆.˚ HI KITTY</h1></div>
+    <div class="lives"><p>Chance:<span id="lives"></span></p></div>
+
+
+    <div class = "timer">
+        <p> Time Remaining: <span id="timeLeft">120</span>seconds</p>
+    </div>
+    <div class="hangman">
+        <img id="hangmanImage" src="images/hangman5.jpg">
+    </div>
+    
+
+    <div class="word-box" id="wordDisplay"></div>
+    <div id="message"></div>
+
+    <div class="keyboard">
+        <div>
+            <button id="btnA" onclick="pressA()">A</button>
+            <button id="btnB" onclick="pressB()">B</button>
+            <button id="btnC" onclick="pressC()">C</button>
+            <button id="btnD" onclick="pressD()">D</button>
+            <button id="btnE" onclick="pressE()">E</button>
+            <button id="btnF" onclick="pressF()">F</button>
+            <button id="btnG" onclick="pressG()">G</button>
+            <button id="btnH" onclick="pressH()">H</button>
+            <button id="btnI" onclick="pressI()">I</button>
+            <button id="btnJ" onclick="pressJ()">J</button>
+            <button id="btnK" onclick="pressK()">K</button>
+            <button id="btnL" onclick="pressL()">L</button>
+            <button id="btnM" onclick="pressM()">M</button>
+            <button id="btnN" onclick="pressN()">N</button>
+        </div>
+        <div>
+            <button id="btnO" onclick="pressO()">O</button>
+            <button id="btnP" onclick="pressP()">P</button>
+            <button id="btnQ" onclick="pressQ()">Q</button>
+            <button id="btnR" onclick="pressR()">R</button>
+            <button id="btnS" onclick="pressS()">S</button>
+            <button id="btnT" onclick="pressT()">T</button>
+            <button id="btnU" onclick="pressU()">U</button>
+            <button id="btnV" onclick="pressV()">V</button>
+            <button id="btnW" onclick="pressW()">W</button>
+            <button id="btnX" onclick="pressX()">X</button>
+            <button id="btnY" onclick="pressY()">Y</button>
+            <button id="btnZ" onclick="pressZ()">Z</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+    <br>
+    <button class="resetButton" onclick="resetGame()">Restart</button>
+    <button class="goHomeButton" onclick="window.location.href='home.html'">Go back to Home Page</button>
+
+</body>
+</html>
